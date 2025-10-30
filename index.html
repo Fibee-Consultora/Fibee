@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fibee</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- Isotipo Fibee arriba derecha -->
+    <img src="isotipo-fibee.png" alt="Fibee" class="isotipo-fibee">
+    
+    <!-- Pantalla 1: Logotipo Fibee -->
+    <div class="screen active" id="screen1">
+        <h1 class="logotipo-fibee">fibee</h1>
+    </div>
+    
+    <!-- Pantalla 2: Abeja y texto inspiracional -->
+    <div class="screen" id="screen2">
+        <img src="abeja-3d.png" alt="Abeja Fibee" class="abeja-3d">
+        <div class="texto-inspiracional">
+            LO<br>PEQUENO<br>TAMBIEN<br><span class="linea-inspira">INSPIRA*</span>
+        </div>
+    </div>
+    
+    <!-- Iconos de redes sociales -->
+    <div class="social-icons">
+        <a href="https://www.instagram.com/fibee.digital/" target="_blank" rel="noopener noreferrer">
+            <img src="icon-instagram.png" alt="Instagram">
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61582902723246" target="_blank" rel="noopener noreferrer">
+            <img src="icon-facebook.png" alt="Facebook">
+        </a>
+        <a href="https://wa.me/51961267471" target="_blank" rel="noopener noreferrer">
+            <img src="icon-whatsapp.png" alt="WhatsApp">
+        </a>
+    </div>
+    
+    
+    <script>
+        const screen1 = document.getElementById('screen1');
+        const screen2 = document.getElementById('screen2');
+        
+        let currentScreen = 1;
+        
+        // Alternar cada 3 segundos
+        setInterval(() => {
+            if (currentScreen === 1) {
+                screen1.classList.remove('active');
+                screen2.classList.add('active');
+                currentScreen = 2;
+            } else {
+                screen2.classList.remove('active');
+                screen1.classList.add('active');
+                currentScreen = 1;
+            }
+        }, 3000);
+    </script>
+    
+</body>
+</html>
